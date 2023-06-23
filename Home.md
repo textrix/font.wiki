@@ -4,6 +4,7 @@ Welcome to the font wiki!
   - 윈도우 환경에서는 시스템에 직접 글꼴 설치하여 옵션에서 설정 가능
   - 안드로이드는 글꼴 설치 방법 없음
   - Obsidian의 snippets에 css 추가하여 설정
+  - https://forum.obsidian.md/t/name-of-default-monospace-font/55765 참조
 ```css
 @font-face {
   font-display: swap;
